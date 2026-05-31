@@ -1,0 +1,142 @@
+[
+  {
+    "id": "conv-1",
+    "description": "User shares basic info",
+    "turns": [
+      {
+        "session_id": "fixture-session-1",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "Hi! I'm Alex. I work at Stripe as a software engineer."},
+          {"role": "assistant", "content": "Nice to meet you, Alex! How's life at Stripe?"}
+        ],
+        "timestamp": "2025-01-10T09:00:00Z",
+        "metadata": {}
+      },
+      {
+        "session_id": "fixture-session-1",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "It's great! I live in San Francisco. My dog Biscuit and I love the parks here."},
+          {"role": "assistant", "content": "San Francisco is beautiful! What kind of dog is Biscuit?"}
+        ],
+        "timestamp": "2025-01-10T09:05:00Z",
+        "metadata": {}
+      },
+      {
+        "session_id": "fixture-session-1",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "Biscuit is a golden retriever. Oh and I'm vegetarian, allergic to shellfish."},
+          {"role": "assistant", "content": "Good to know about your dietary preferences! Golden retrievers are wonderful dogs."}
+        ],
+        "timestamp": "2025-01-10T09:10:00Z",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "conv-2",
+    "description": "User discusses tech preferences",
+    "turns": [
+      {
+        "session_id": "fixture-session-2",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "I've been coding in TypeScript a lot lately. I love how it catches bugs at compile time."},
+          {"role": "assistant", "content": "TypeScript has really improved developer experience. What are you building?"}
+        ],
+        "timestamp": "2025-02-01T14:00:00Z",
+        "metadata": {}
+      },
+      {
+        "session_id": "fixture-session-2",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "Working on a React dashboard at work. Also prefer VS Code as my editor."},
+          {"role": "assistant", "content": "VS Code with TypeScript is a powerful combo!"}
+        ],
+        "timestamp": "2025-02-01T14:10:00Z",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "conv-3",
+    "description": "Job change — fact evolution",
+    "turns": [
+      {
+        "session_id": "fixture-session-3",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "Big news! I just started at Notion as a Product Manager. Excited for the change!"},
+          {"role": "assistant", "content": "Congratulations! That's a big move from engineering to PM. How's it going?"}
+        ],
+        "timestamp": "2025-03-15T10:00:00Z",
+        "metadata": {}
+      },
+      {
+        "session_id": "fixture-session-3",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "Also I moved to Berlin last month! Needed a change of scenery."},
+          {"role": "assistant", "content": "Berlin is amazing! How are you and Biscuit adjusting?"}
+        ],
+        "timestamp": "2025-03-15T10:15:00Z",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "conv-4",
+    "description": "Evolving opinions on TypeScript",
+    "turns": [
+      {
+        "session_id": "fixture-session-4",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "TypeScript generics are getting really annoying. Spent hours debugging type errors today."},
+          {"role": "assistant", "content": "TypeScript's type system can be complex. What specific issues are you running into?"}
+        ],
+        "timestamp": "2025-04-01T16:00:00Z",
+        "metadata": {}
+      },
+      {
+        "session_id": "fixture-session-4",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "I think TypeScript is fine for big projects but I'd use Python for quick scripts. Actually, I prefer Python for most things now."},
+          {"role": "assistant", "content": "That's a pretty common evolution! Python is great for scripting and rapid prototyping."}
+        ],
+        "timestamp": "2025-04-01T16:15:00Z",
+        "metadata": {}
+      }
+    ]
+  },
+  {
+    "id": "conv-5",
+    "description": "Correction scenario",
+    "turns": [
+      {
+        "session_id": "fixture-session-5",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "I'm preparing for a system design interview at a FAANG company next week."},
+          {"role": "assistant", "content": "Good luck! What topics are you focusing on?"}
+        ],
+        "timestamp": "2025-04-10T11:00:00Z",
+        "metadata": {}
+      },
+      {
+        "session_id": "fixture-session-5",
+        "user_id": "fixture-user-1",
+        "messages": [
+          {"role": "user", "content": "Actually, sorry — I meant it's a startup, not FAANG. It's a Series B AI company."},
+          {"role": "assistant", "content": "No worries! AI startups are exciting. What's the company focused on?"}
+        ],
+        "timestamp": "2025-04-10T11:10:00Z",
+        "metadata": {}
+      }
+    ]
+  }
+]

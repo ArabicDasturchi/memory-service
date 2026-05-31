@@ -1,0 +1,74 @@
+[
+  {
+    "id": "probe-1",
+    "query": "Where does this user currently live?",
+    "user_id": "fixture-user-1",
+    "session_id": "probe-session",
+    "expected_facts": ["Berlin"],
+    "unexpected_facts": ["San Francisco"],
+    "description": "Should return current city (Berlin), not old city (San Francisco)"
+  },
+  {
+    "id": "probe-2",
+    "query": "Where does the user work?",
+    "user_id": "fixture-user-1",
+    "session_id": "probe-session",
+    "expected_facts": ["Notion", "PM"],
+    "unexpected_facts": [],
+    "description": "Should return current employer (Notion as PM), superseding Stripe"
+  },
+  {
+    "id": "probe-3",
+    "query": "What's the user's dog's name?",
+    "user_id": "fixture-user-1",
+    "session_id": "probe-session",
+    "expected_facts": ["Biscuit"],
+    "unexpected_facts": [],
+    "description": "Should recall pet name"
+  },
+  {
+    "id": "probe-4",
+    "query": "What city does the user with the dog named Biscuit live in?",
+    "user_id": "fixture-user-1",
+    "session_id": "probe-session",
+    "expected_facts": ["Berlin", "Biscuit"],
+    "unexpected_facts": [],
+    "description": "Multi-hop: connect pet name to current city"
+  },
+  {
+    "id": "probe-5",
+    "query": "What are the user's dietary restrictions?",
+    "user_id": "fixture-user-1",
+    "session_id": "probe-session",
+    "expected_facts": ["vegetarian", "shellfish"],
+    "unexpected_facts": [],
+    "description": "Should recall dietary preferences"
+  },
+  {
+    "id": "probe-6",
+    "query": "What programming languages does the user prefer?",
+    "user_id": "fixture-user-1",
+    "session_id": "probe-session",
+    "expected_facts": ["Python"],
+    "unexpected_facts": [],
+    "description": "Should show evolved opinion favoring Python"
+  },
+  {
+    "id": "probe-7",
+    "query": "What do you know about quantum computing preferences?",
+    "user_id": "fixture-user-1",
+    "session_id": "probe-session",
+    "expected_facts": [],
+    "unexpected_facts": [],
+    "description": "Noise resistance — topic never discussed, should return minimal context"
+  },
+  {
+    "id": "probe-8",
+    "query": "Tell me about the user's career history",
+    "user_id": "fixture-user-1",
+    "session_id": "probe-session",
+    "expected_facts": ["Notion", "Stripe"],
+    "unexpected_facts": [],
+    "description": "Should show both current and previous employment"
+  }
+]
